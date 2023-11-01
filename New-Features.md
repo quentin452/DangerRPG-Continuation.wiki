@@ -1,1 +1,1 @@
-Make a better item info UI , add UI for bow
+Make a better item info UI , add UI for bows

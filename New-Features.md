@@ -1,3 +1,3 @@
-Add utilities to staffs
+Enable Staff features
 
-Add a new ui when using Bows
+Enable Bow UI features

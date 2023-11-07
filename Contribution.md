@@ -53,4 +53,36 @@ How to fix these issues ?
 
 2 : add your problematic mod to [dependencies.gradle](https://github.com/quentin452/DangerRPG-Continuation/blob/main/dependencies.gradle)
 
-3 : make a Class that will add a hook in this folder https://github.com/quentin452/DangerRPG-Continuation/tree/main/src/main/java/mixac1/dangerrpg/hook , make sure that your hook is organized by mods etc...
+3 : make a Class that will add a hook in this folder [hook Folder](https://github.com/quentin452/DangerRPG-Continuation/tree/main/src/main/java/mixac1/dangerrpg/hook) , make sure that your hook is organized by mods etc..., the hook will be named has ExampleHook for the wiki
+
+4 : if you want to fix an entity that extends Skeleton by example : go to [HookFixEntityAttributes.java](https://github.com/quentin452/DangerRPG-Continuation/blob/main/src/main/java/mixac1/dangerrpg/hook/core/HookFixEntityAttributes.java) copy and paste the whole methods + the comment(important) that have Hook for {@link EntitySkeleton} into your ExampleHook 
+
+![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/30c4b7db-d5bd-40e3-97fe-674a7c146706)
+
+5 : change the @Link + the that parameter of the method for the entity that need to be fixed (for my case EntityStray)
+
+6 : here is what you should get now
+
+![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/256fd23e-6220-4b39-a91d-538f8171cc40)
+
+7 : you can personallized the hook if you want
+
+8 : now go here [RPGHookLoader.java](https://github.com/quentin452/DangerRPG-Continuation/blob/main/src/main/java/mixac1/dangerrpg/hook/RPGHookLoader.java) and call your modded hook to the Modded hooks section like this
+
+![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/c43af5af-1c8c-4b42-9b31-fee286dab341)
+
+9 : now go here [RPGCapability.java](https://github.com/quentin452/DangerRPG-Continuation/blob/main/src/main/java/mixac1/dangerrpg/init/RPGCapability.java) and go to registerDefaultRPGEntities method section
+
+10 : add your modded entities to the method for my case again EntityStray , ATTENTION add your modded entity in a isModLoaded section because if you don't add the isModLoaded section with the modid of the mod that add the modded entity you can get a crash on startup if you don't have the modid installed in your mod folder
+
+![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/1d95e231-7dc4-4022-81a0-8dd172ab0c61)
+
+code example : 
+
+// Check if the etfuturum mod is loaded
+if (Loader.isModLoaded("etfuturum")) {
+    RPGRegister.registerRPGEntity(EntityStray.class, new RPGRangeEntityMob(2f));
+}
+
+11 : launch the game and see if the issue is fixed
+

@@ -46,3 +46,8 @@ not normal skeleton :
 
 ![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/2a99af3d-26b2-4ee6-8ea2-10e52fcb9678)
 
+
+How to fix these issues ?
+
+1 : go to your IDE 
+2 : add your problematic mod to [dependencies.gradle](https://github.com/quentin452/DangerRPG-Continuation/blob/main/dependencies.gradle)

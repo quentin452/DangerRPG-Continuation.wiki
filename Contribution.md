@@ -79,10 +79,12 @@ How to fix these issues ?
 
 code example : 
 
+```
 // Check if the etfuturum mod is loaded
 if (Loader.isModLoaded("etfuturum")) {
     RPGRegister.registerRPGEntity(EntityStray.class, new RPGRangeEntityMob(2f));
 }
+```
 
 11 : launch the game and see if the issue is fixed
 

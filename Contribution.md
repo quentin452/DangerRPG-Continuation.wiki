@@ -15,3 +15,16 @@ with these lines or some features from the mod will not work but ATTENTION this 
 # Common fixable issues
 
 If you have issues like this , [#40](https://github.com/quentin452/DangerRPG-Continuation/issues/40) [#47](https://github.com/quentin452/DangerRPG-Continuation/issues/47) you could make a contribution
+
+linked to #40
+
+![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/ce684219-453a-4caf-877d-a96416eed515)
+
+![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/7ebf4957-66a0-48fd-803f-e58b70c7b6b0)
+
+linked to #47
+
+![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/78360386-9172-47aa-9e34-4ff4aa2fb746)
+
+![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/2a99af3d-26b2-4ee6-8ea2-10e52fcb9678)
+

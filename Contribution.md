@@ -52,3 +52,5 @@ How to fix these issues ?
 1 : go to your IDE 
 
 2 : add your problematic mod to [dependencies.gradle](https://github.com/quentin452/DangerRPG-Continuation/blob/main/dependencies.gradle)
+
+3 : make a hooks in this folder https://github.com/quentin452/DangerRPG-Continuation/tree/main/src/main/java/mixac1/dangerrpg/hook , make sure that your hook is organized by mods etc...

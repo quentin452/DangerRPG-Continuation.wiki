@@ -1,3 +1,5 @@
+IF THE WIKI ISN'T COMPLETE FOR YOU OR THERE IS SYNTHAX ERROR ,FEEL FREE TO MAKE AN ISSUE TO THE GITHUB (i am not english)
+
 # Notes for Developers
 
 You must add the following line in the VM arguments in your IDE

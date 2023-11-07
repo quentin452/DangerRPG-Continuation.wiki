@@ -20,15 +20,25 @@ How to know which entities have problems? see these
 
 linked to #40
 
-if your skeleton doesn't have this logo , thats probably mean that there is a problem
+normal golem : 
 
 ![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/ce684219-453a-4caf-877d-a96416eed515)
+
+not normal golem : 
 
 ![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/7ebf4957-66a0-48fd-803f-e58b70c7b6b0)
 
 linked to #47
 
+if your skeleton doesn't have this logo , thats probably mean that there is a problem
+
+![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/991f7b57-7e57-403d-bb42-95adcea7daa9)
+
+normal skeleton : 
+
 ![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/78360386-9172-47aa-9e34-4ff4aa2fb746)
+
+not normal skeleton : 
 
 ![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/2a99af3d-26b2-4ee6-8ea2-10e52fcb9678)
 

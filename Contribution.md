@@ -20,6 +20,10 @@ How to know which entities have problems? see these
 
 linked to #40
 
+if your entity doesn't have this logo and his an entity that can attack,thats probably mean that there is a problem 
+
+![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/63070d96-81d5-4d01-9b08-9b38b35b362d)
+
 normal golem : 
 
 ![image](https://github.com/quentin452/DangerRPG-Continuation/assets/42176772/ce684219-453a-4caf-877d-a96416eed515)

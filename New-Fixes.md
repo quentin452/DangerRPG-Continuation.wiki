@@ -9,3 +9,5 @@ Fix [#15](https://github.com/quentin452/DangerRPG-Continuation/issues/15), fix n
 Fix [#32](https://github.com/quentin452/DangerRPG-Continuation/issues/32), fix synchronizations issues of Strenghts value
 
 Fix [#34](https://github.com/quentin452/DangerRPG-Continuation/issues/34), disable durability rendering on gui to fix "Durability Bar of items cause issues on guis"
+
+Fix [#40](https://github.com/quentin452/DangerRPG-Continuation/issues/40) + [#47](https://github.com/quentin452/DangerRPG-Continuation/issues/47) Add support for EntityStray from EtfuturumRequiem + Golem from Golem Tweaks

@@ -1,4 +1,4 @@
-Fix [#2](https://github.com/quentin452/DangerRPG-Continuation/issues/2), fix stats being resetted when changing dimensions(visually) (Only Health gui issues remain) but its a minor issue, see [#36](https://github.com/quentin452/DangerRPG-Continuation/issues/36)
+Fix [#2](https://github.com/quentin452/DangerRPG-Continuation/issues/2) + [#36](https://github.com/quentin452/DangerRPG-Continuation/issues/36), fix stats being resetted when changing dimensions(visually)
 
 Fix [#8](https://github.com/quentin452/DangerRPG-Continuation/issues/8), fix durability function is inverted
 

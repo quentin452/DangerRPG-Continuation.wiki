@@ -1,1 +1,1 @@
-t
+Don't use HookLib , fix micro freeze during playing and get better compat with another modded entities
